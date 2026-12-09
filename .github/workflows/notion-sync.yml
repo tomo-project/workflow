@@ -1270,6 +1270,11 @@ jobs:
                         sourceId
                     },
 
+                    template: {
+                      type:
+                        'default'
+                    },
+
                     properties
                   }
                 );
