@@ -74,7 +74,6 @@ jobs:
               'WhiteBin-bin': '🐯 백현빈',
               'sooloin': '🐧 조수빈',
               'Anchovia': '🐉 전병훈',
-              'KJK1023': '🧙🏻‍♂️ 김재균',
             };
 
             const ASSIGNEE_COLORS = {
@@ -83,7 +82,6 @@ jobs:
               '🐯 백현빈': 'orange',
               '🐧 조수빈': 'gray',
               '🐉 전병훈': 'green',
-              '🧙🏻‍♂️ 김재균': 'blue',
             };
 
             const TYPE_COLORS = {
@@ -105,7 +103,6 @@ jobs:
               '🐯 백현빈': 'orange',
               '🐧 조수빈': 'gray',
               '🐉 전병훈': 'green',
-              '🧙🏻‍♂️ 김재균': 'blue'
             };
 
             const AREA_COLORS = {
