@@ -66,7 +66,9 @@ $labels = @(
     @{ Name = "📚 Docs"; Color = "2a1f61"; Description = "프로젝트 문서 수정 및 추가" },
     @{ Name = "🔒 Security"; Color = "4d4047"; Description = "보안 관련 작업" },
     @{ Name = "🧪 Test"; Color = "1b2f28"; Description = "유닛 테스트, 통합 테스트 코드" },
-    @{ Name = "👑 MVP"; Color = "D73A4A"; Description = "최소 기능 제품(MVP)에 포함되는 핵심 기능" }
+    @{ Name = "👑 MVP"; Color = "D73A4A"; Description = "최소 기능 제품(MVP)에 포함되는 핵심 기능" },
+    @{ Name = "🐲 이해인"; Color = "ffffff"; Description = "이해인 담당 파트" },
+    @{ Name = "🐶 이재인"; Color = "ebbffb"; Description = "이재인 담당 파트" },
     @{ Name = "🔥 2차 기능"; Color = "F97316"; Description = "MVP 이후 추가로 구현할 확장 기능" }
 )
 

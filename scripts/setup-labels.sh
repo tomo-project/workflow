@@ -54,6 +54,8 @@ create_label "📚 Docs" "2a1f61" "프로젝트 문서 수정 및 추가"
 create_label "🔒 Security" "4d4047" "보안 관련 작업"
 create_label "🧪 Test" "1b2f28" "유닛 테스트, 통합 테스트 코드"
 create_label "👑 MVP" "D73A4A" "최소 기능 제품(MVP)에 포함되는 핵심 기능"
+create_label "🐲 이해인" "ffffff" "이해인 담당 파트"
+create_label "🐶 이재인" "ebbffb" "이재인 담당 파트"
 create_label "🔥 2차 기능" "F97316" "MVP 이후 추가로 구현할 확장 기능"
 
 echo "Label 설정이 완료되었습니다."

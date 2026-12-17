@@ -52,6 +52,8 @@ jobs:
               'sooloin': '🐧 조수빈',
               'Anchovia': '🐉 전병훈',
               'KJK1023': '🧙🏻‍♂️ 김재균',
+              'LeeJaeIn04': '🐶 이재인',
+              'saranghein': '🐲 이해인',
             };
             const WORK_TYPE_LABELS = new Set([
               'Chore', '⚙️ Chore',
@@ -66,6 +68,8 @@ jobs:
               'Test', '🧪 Test',
               'Style', '🧹 Style',
               'Design', '🎨 Design',
+              '🐲 이해인',
+              '🐶 이재인',
             ]);
 
             const end = new Date();
